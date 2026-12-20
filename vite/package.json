@@ -25,6 +25,11 @@
   "peerDependencies": {
     "vite": "^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
   },
-  "author": "TwistedTamarin Ltd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/vite"
+  },
+  "author": "TwistedTamarin ltd",
   "homepage": "https://twistedtamarin.com"
 }

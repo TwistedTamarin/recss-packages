@@ -19,6 +19,11 @@
   "engines": {
     "node": ">=18"
   },
-  "author": "TwistedTamarin Ltd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/skill"
+  },
+  "author": "TwistedTamarin ltd",
   "homepage": "https://recss.twistedtamarin.com"
 }

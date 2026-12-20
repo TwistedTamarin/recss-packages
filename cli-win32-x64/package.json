@@ -17,6 +17,11 @@
     "bin/recss.exe",
     "LICENSE"
   ],
-  "author": "TwistedTamarin Ltd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/cli-win32-x64"
+  },
+  "author": "TwistedTamarin ltd",
   "homepage": "https://twistedtamarin.com"
 }

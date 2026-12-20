@@ -28,6 +28,11 @@
     "@recss/cli-linux-x64": "0.8.1",
     "@recss/cli-win32-x64": "0.8.1"
   },
-  "author": "TwistedTamarin Ltd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/cli"
+  },
+  "author": "TwistedTamarin ltd",
   "homepage": "https://twistedtamarin.com"
 }
