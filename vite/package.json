@@ -1,6 +1,6 @@
 {
   "name": "@recss/vite",
-  "version": "0.8.5",
+  "version": "0.8.6",
   "description": "Vite integration for the recss Rust CLI",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -20,7 +20,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@recss/cli": "0.8.5"
+    "@recss/cli": "0.8.6"
   },
   "peerDependencies": {
     "vite": "^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"

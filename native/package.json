@@ -1,6 +1,6 @@
 {
   "name": "@recss/native",
-  "version": "0.8.5",
+  "version": "0.8.6",
   "description": "React Native and Expo integration for recss",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -33,7 +33,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@recss/cli": "0.8.5"
+    "@recss/cli": "0.8.6"
   },
   "peerDependencies": {
     "@expo/metro-config": "^58.0.0",
