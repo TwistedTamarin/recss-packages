@@ -1,6 +1,6 @@
 {
   "name": "@recss/nextjs",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Next.js integration for the recss Rust CLI",
   "license": "SEE LICENSE IN LICENSE",
   "main": "./index.cjs",
@@ -22,7 +22,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@recss/cli": "0.8.1"
+    "@recss/cli": "0.8.2"
   },
   "peerDependencies": {
     "next": ">=14.0.0",

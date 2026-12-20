@@ -1,6 +1,6 @@
 {
   "name": "@recss/cli-win32-x64",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "recss CLI binary for Windows x64",
   "license": "SEE LICENSE IN LICENSE",
   "main": "./bin/recss.exe",
