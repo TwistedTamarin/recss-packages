@@ -1,18 +1,29 @@
 # @recss/cli
 
-The CLI also expands @apply directives from CSS provided on stdin:
+The recss command line interface builds generated CSS for your project and can transform CSS files that use `@apply`.
 
-~~~sh
-recss transform-css --root . < app.css > app.compiled.css
-~~~
-
-Install the matching recss binary package and expose it through the `recss` command. The package selects a binary by the current operating system and CPU architecture. macOS uses one universal binary for both Apple silicon and Intel Macs.
+## Install
 
 ```sh
 npm install --save-dev @recss/cli
+```
+
+The package installs the matching executable for your platform automatically. Supported platforms are Windows x64, Linux x64, and universal macOS for Apple silicon and Intel Macs.
+
+## Build CSS
+
+Run the CLI from your project root:
+
+```sh
 npx recss build
 ```
 
-`@recss/vite`, `@recss/nextjs`, and `@recss/native` depend on this package, so installing an integration installs the matching binary as an optional platform package. Set `RECSS_BINARY` to use a custom executable.
+## Transform CSS
 
-Supported targets are Windows x64, Linux x64, and universal macOS (arm64 and x64). The Windows x64 executable is included now. To build Linux from Windows, run the root `build-wsl.bat`; it launches the root `build.sh` inside WSL, where the repository is staged under `~/build-recss` before Cargo builds it. Run the root `build.mac.bat` to build the universal macOS binary on the paired Mac mini. Publish each platform package before publishing `@recss/cli`.
+The `transform-css` command expands `@apply` directives. It reads CSS from standard input and writes the transformed CSS to standard output:
+
+```sh
+npx recss transform-css --root . < app.css > app.compiled.css
+```
+
+Framework integrations such as `@recss/vite`, `@recss/nextjs`, and `@recss/native` install the CLI as a dependency. Set `RECSS_BINARY` to use a custom executable instead of the bundled platform binary.

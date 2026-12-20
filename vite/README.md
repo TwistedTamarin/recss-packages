@@ -1,6 +1,12 @@
 # @recss/vite
 
-CSS files can use <code>@apply</code> to expand recss utilities into declarations inside your own selectors. Vite runs this transform during the build; the emitted CSS contains ordinary declarations and needs no browser runtime:
+## Install
+
+```sh
+npm install --save-dev @recss/vite
+```
+
+CSS files can use `@apply` to expand recss utilities into declarations inside your own selectors. Vite runs this transform during the build; the emitted CSS contains ordinary declarations and needs no browser runtime:
 
 ~~~css
 .notice {
@@ -8,7 +14,7 @@ CSS files can use <code>@apply</code> to expand recss utilities into declaration
 }
 ~~~
 
-The standalone CLI can transform CSS from stdin with <code>recss transform-css --root . &lt; app.css &gt; app.compiled.css</code>.
+The standalone CLI can transform CSS from standard input with `recss transform-css --root . < app.css > app.compiled.css`.
 
 Run the recss Rust binary from Vite and import its generated CSS as a virtual stylesheet.
 
@@ -35,13 +41,13 @@ plugins: [recss({ binaryPath: 'path/to/recss' })]
 
 Use `content` to pass one or more content roots and `outFile` to change the generated CSS path. The default output is `.recss/recss.css` under the Vite project root. The generated file is imported and bundled by Vite.
 
-Set `mangle: true` to give detected RECSS utilities short, obfuscated class names in production builds:
+Set `mangle: true` to give detected recss utilities short, obfuscated class names in production builds:
 
 ```ts
 plugins: [recss({ mangle: true })]
 ```
 
-After Vite writes a production build, the plugin mangles its emitted files and RECSS emits matching selectors. It never rewrites source files, and development builds stay unchanged. The mapping is written to `.recss/recss.css.mangle.json`; omit it from public deployments if you do not want to expose the original utility names. Static class lists and quoted class strings in class attributes are supported; dynamically constructed names cannot be mapped.
+After Vite writes a production build, the plugin mangles its emitted files and recss emits matching selectors. It never rewrites source files, and development builds stay unchanged. The mapping is written to `.recss/recss.css.mangle.json`; omit it from public deployments if you do not want to expose the original utility names. Static class lists and quoted class strings in class attributes are supported; dynamically constructed names cannot be mapped.
 
 For standalone builds, create a map while generating the RECSS stylesheet, then explicitly run the mangler against the built output directory:
 

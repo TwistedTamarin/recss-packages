@@ -4,14 +4,14 @@ This folder is a portable Agent Skill. Keep the `recss` directory name and copy 
 
 ## Install from npm
 
-After `@recss/skill` is published, run one of these commands from the project where the skill should be available:
+Run one of these commands from the project where the skill should be available:
 
 ```sh
 npx --yes --package @recss/skill recss-skill install --agent codex --scope project
 npx --yes --package @recss/skill recss-skill install --agent claude --scope project
 ```
 
-Use `--agent both` to install for Codex and Claude Code at once. Use `--scope user` to install under your home directory instead of the current project. Existing skill files are preserved by default; pass `--force` to replace them.
+Use `--agent both` to install for Codex and Claude Code at once. Use `--scope user` to install under your home directory instead of the current project. If a skill already exists at the destination, the installer stops; pass `--force` to replace it.
 
 ## Codex
 

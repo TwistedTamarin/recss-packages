@@ -2,7 +2,7 @@
 
 React Native and Expo integration for recss. It uses the current Metro CSS pipeline and `react-native-css` to compile recss utility rules into native styles. The Rust compiler still scans source files and generates the stylesheet at build time; there is no runtime recss parser.
 
-The initial integration targets the current NativeWind v5 reference toolchain: Expo SDK 58.1, React Native 0.88, and `react-native-css` 4.0.0-rc.1. It does not include adapters for earlier React Native or Expo releases. The CSS engine is currently a release candidate, so pin compatible versions together.
+This release supports Expo SDK 58.1, React Native 0.88, and `react-native-css` 4.0.0-rc.1. It does not support earlier Expo or React Native releases. `react-native-css` is a release candidate, so keep its version aligned with the one shown below.
 
 ## Install
 
@@ -11,7 +11,7 @@ npm install @recss/native react-native-css@4.0.0-rc.1
 npx expo install react-native-reanimated react-native-worklets
 ```
 
-Use the Expo SDK 58 compatible React Native version selected by Expo. Install PostCSS if your project does not already provide it. For framework-less React Native, install `@expo/metro-config` and use it to create the Metro config; Expo itself is optional.
+Use the React Native version selected for your Expo SDK. Install PostCSS if your project does not already provide it. For a React Native project without Expo, install `@expo/metro-config` and use it to create the Metro config; the `expo` package itself is optional.
 
 ## Configure Metro
 
@@ -79,6 +79,6 @@ For Expo Router, import the CSS once from `app/_layout.tsx`. Metro CSS support i
 
 ## Native support boundary
 
-The native target omits browser reset and base rules, and emits utilities without CSS cascade layers. The `react-native-css` engine maps supported CSS declarations and selectors to React Native styles. CSS features without a React Native equivalent—such as browser-only pseudo-elements, filters, and unsupported layout properties—do not gain native behavior just because their utility was generated. Check the engine's CSS support before relying on a utility in a native screen.
+The native target omits browser reset and base rules, and emits utilities without CSS cascade layers. The `react-native-css` engine maps supported CSS declarations and selectors to React Native styles. CSS features without a React Native equivalent, such as browser-only pseudo-elements, filters, and unsupported layout properties, do not gain native behavior just because recss generated their utilities. Check that the CSS engine supports a utility before relying on it in a native screen.
 
 Use recss's web target for websites and the native target through this package for Expo or React Native. Both targets use the same token names and utility class names.
