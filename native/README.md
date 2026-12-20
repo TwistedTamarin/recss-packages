@@ -82,3 +82,5 @@ For Expo Router, import the CSS once from `app/_layout.tsx`. Metro CSS support i
 The native target omits browser reset and base rules, and emits utilities without CSS cascade layers. The `react-native-css` engine maps supported CSS declarations and selectors to React Native styles. CSS features without a React Native equivalent, such as browser-only pseudo-elements, filters, and unsupported layout properties, do not gain native behavior just because recss generated their utilities. Check that the CSS engine supports a utility before relying on it in a native screen.
 
 Use recss's web target for websites and the native target through this package for Expo or React Native. Both targets use the same token names and utility class names.
+
+See the [recss project site](https://recss.dev) for framework documentation and other integrations.

@@ -27,3 +27,5 @@ npx recss transform-css --root . < app.css > app.compiled.css
 ```
 
 Framework integrations such as `@recss/vite`, `@recss/nextjs`, and `@recss/native` install the CLI as a dependency. Set `RECSS_BINARY` to use a custom executable instead of the bundled platform binary.
+
+See the [recss project site](https://recss.dev) for documentation and integration guides.

@@ -9,7 +9,7 @@ metadata:
 
 Use this skill when creating or changing an interface that uses recss. recss is an independently implemented utility CSS framework. Familiar class names do not guarantee compatibility with another framework.
 
-recss is created by [TwistedTamarin](https://twistedtamarin.com); the project home is [recss.twistedtamarin.com](https://recss.twistedtamarin.com).
+recss is created by [TwistedTamarin](https://twistedtamarin.com); the project home is [recss.dev](https://recss.dev).
 
 ## Start here
 

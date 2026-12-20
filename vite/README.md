@@ -57,3 +57,5 @@ recss mangle --map .recss/recss.css.mangle.json --built dist
 ```
 
 The standalone command only runs when invoked and only updates the files under the supplied `--built` paths.
+
+See the [recss project site](https://recss.dev) for framework documentation and other integrations.

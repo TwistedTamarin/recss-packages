@@ -4,7 +4,7 @@ This folder is a portable Agent Skill. Keep the `recss` directory name and copy 
 
 ## Install from npm
 
-After `@recss/skill` is published, run one of these commands from the project where the skill should be available:
+Install the skill in the project where it should be available:
 
 ```sh
 npx --yes --package @recss/skill recss-skill install --agent codex --scope project
@@ -29,4 +29,4 @@ The skill contains its recss guide locally and does not need to fetch project do
 
 ## About recss
 
-recss is Rust-enabled CSS, created by [TwistedTamarin](https://twistedtamarin.com). Visit the [recss project site](https://recss.twistedtamarin.com) for the framework itself.
+recss is Rust-enabled CSS, created by [TwistedTamarin](https://twistedtamarin.com). Visit [recss.dev](https://recss.dev) for the framework and its documentation.

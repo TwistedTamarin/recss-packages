@@ -8,3 +8,5 @@ It is installed automatically as an optional platform dependency by [@recss/cli]
     npx recss build
 
 The executable is bin/recss. This package supports macOS arm64 and x64.
+
+See [recss.dev](https://recss.dev) for documentation and integration guides.

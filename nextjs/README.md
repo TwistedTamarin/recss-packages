@@ -51,3 +51,5 @@ For the Pages Router, import the stylesheet from `pages/_app.js` or `pages/_app.
 The `content` option defaults to the project root. Generated CSS is inserted directly into the stylesheet, and its temporary build file is removed after processing. Set `binaryPath` to use a custom recss executable.
 
 Next.js disables its default PostCSS setup when a custom PostCSS configuration is present. Add any other PostCSS transformations your project needs to `postcss.config.mjs`.
+
+See the [recss project site](https://recss.dev) for framework documentation and other integrations.
