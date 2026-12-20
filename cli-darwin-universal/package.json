@@ -1,24 +1,24 @@
 {
-    "name":  "@recss/cli-darwin-universal",
-    "version":  "0.8.4",
-    "description":  "Universal recss CLI binary for macOS arm64 and x64",
-    "license":  "SEE LICENSE IN LICENSE",
-    "main":  "./bin/recss",
-    "bin":  {
-                "recss":  "./bin/recss"
-            },
-    "os":  [
-               "darwin"
-           ],
-    "files":  [
-                  "bin/recss",
-                  "LICENSE"
-              ],
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/TwistedTamarin/recss-packages.git",
-                       "directory":  "packages/@recss/cli-darwin-universal"
-                   },
-    "author":  "TwistedTamarin ltd",
-    "homepage":  "https://twistedtamarin.com"
+  "name": "@recss/cli-darwin-universal",
+  "version": "0.8.5",
+  "description": "Universal recss CLI binary for macOS arm64 and x64",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./bin/recss",
+  "bin": {
+    "recss": "./bin/recss"
+  },
+  "os": [
+    "darwin"
+  ],
+  "files": [
+    "bin/recss",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/cli-darwin-universal"
+  },
+  "author": "TwistedTamarin ltd",
+  "homepage": "https://twistedtamarin.com"
 }

@@ -1,38 +1,38 @@
 {
-    "name":  "@recss/cli",
-    "version":  "0.8.4",
-    "description":  "Platform-aware recss command line runner",
-    "license":  "SEE LICENSE IN LICENSE",
-    "type":  "module",
-    "exports":  {
-                    ".":  {
-                              "types":  "./index.d.ts",
-                              "import":  "./index.js"
-                          }
-                },
-    "bin":  {
-                "recss":  "./bin/recss.js"
-            },
-    "files":  [
-                  "index.js",
-                  "index.d.ts",
-                  "bin/recss.js",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "engines":  {
-                    "node":  "\u003e=18"
-                },
-    "optionalDependencies":  {
-                                 "@recss/cli-darwin-universal":  "0.8.2",
-                                 "@recss/cli-linux-x64":  "0.8.2",
-                                 "@recss/cli-win32-x64":  "0.8.2"
-                             },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/TwistedTamarin/recss-packages.git",
-                       "directory":  "packages/@recss/cli"
-                   },
-    "author":  "TwistedTamarin ltd",
-    "homepage":  "https://twistedtamarin.com"
+  "name": "@recss/cli",
+  "version": "0.8.5",
+  "description": "Platform-aware recss command line runner",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "bin": {
+    "recss": "./bin/recss.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/recss.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "@recss/cli-darwin-universal": "0.8.5",
+    "@recss/cli-linux-x64": "0.8.5",
+    "@recss/cli-win32-x64": "0.8.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/cli"
+  },
+  "author": "TwistedTamarin ltd",
+  "homepage": "https://twistedtamarin.com"
 }

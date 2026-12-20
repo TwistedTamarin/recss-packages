@@ -1,27 +1,27 @@
 {
-    "name":  "@recss/cli-linux-x64",
-    "version":  "0.8.4",
-    "description":  "recss CLI binary for Linux x64",
-    "license":  "SEE LICENSE IN LICENSE",
-    "main":  "./bin/recss",
-    "bin":  {
-                "recss":  "./bin/recss"
-            },
-    "os":  [
-               "linux"
-           ],
-    "cpu":  [
-                "x64"
-            ],
-    "files":  [
-                  "bin/recss",
-                  "LICENSE"
-              ],
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/TwistedTamarin/recss-packages.git",
-                       "directory":  "packages/@recss/cli-linux-x64"
-                   },
-    "author":  "TwistedTamarin ltd",
-    "homepage":  "https://twistedtamarin.com"
+  "name": "@recss/cli-linux-x64",
+  "version": "0.8.5",
+  "description": "recss CLI binary for Linux x64",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./bin/recss",
+  "bin": {
+    "recss": "./bin/recss"
+  },
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin/recss",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/cli-linux-x64"
+  },
+  "author": "TwistedTamarin ltd",
+  "homepage": "https://twistedtamarin.com"
 }

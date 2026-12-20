@@ -1,38 +1,38 @@
 {
-    "name":  "@recss/nextjs",
-    "version":  "0.8.4",
-    "description":  "Next.js integration for the recss Rust CLI",
-    "license":  "SEE LICENSE IN LICENSE",
-    "main":  "./index.cjs",
-    "types":  "./index.d.ts",
-    "exports":  {
-                    ".":  {
-                              "types":  "./index.d.ts",
-                              "require":  "./index.cjs",
-                              "default":  "./index.cjs"
-                          }
-                },
-    "files":  [
-                  "index.cjs",
-                  "index.d.ts",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "engines":  {
-                    "node":  "\u003e=18"
-                },
-    "dependencies":  {
-                         "@recss/cli":  "0.8.4"
-                     },
-    "peerDependencies":  {
-                             "next":  "\u003e=14.0.0",
-                             "postcss":  "\u003e=8.4.0"
-                         },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/TwistedTamarin/recss-packages.git",
-                       "directory":  "packages/@recss/nextjs"
-                   },
-    "author":  "TwistedTamarin ltd",
-    "homepage":  "https://twistedtamarin.com"
+  "name": "@recss/nextjs",
+  "version": "0.8.5",
+  "description": "Next.js integration for the recss Rust CLI",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./index.cjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./index.cjs",
+      "default": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@recss/cli": "0.8.5"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0",
+    "postcss": ">=8.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/nextjs"
+  },
+  "author": "TwistedTamarin ltd",
+  "homepage": "https://twistedtamarin.com"
 }

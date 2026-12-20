@@ -1,35 +1,35 @@
 {
-    "name":  "@recss/vite",
-    "version":  "0.8.4",
-    "description":  "Vite integration for the recss Rust CLI",
-    "license":  "SEE LICENSE IN LICENSE",
-    "type":  "module",
-    "exports":  {
-                    ".":  {
-                              "types":  "./index.d.ts",
-                              "import":  "./index.js"
-                          }
-                },
-    "files":  [
-                  "index.js",
-                  "index.d.ts",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "engines":  {
-                    "node":  "\u003e=18"
-                },
-    "dependencies":  {
-                         "@recss/cli":  "0.8.4"
-                     },
-    "peerDependencies":  {
-                             "vite":  "^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
-                         },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/TwistedTamarin/recss-packages.git",
-                       "directory":  "packages/@recss/vite"
-                   },
-    "author":  "TwistedTamarin ltd",
-    "homepage":  "https://twistedtamarin.com"
+  "name": "@recss/vite",
+  "version": "0.8.5",
+  "description": "Vite integration for the recss Rust CLI",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@recss/cli": "0.8.5"
+  },
+  "peerDependencies": {
+    "vite": "^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
+    "directory": "packages/@recss/vite"
+  },
+  "author": "TwistedTamarin ltd",
+  "homepage": "https://twistedtamarin.com"
 }
