@@ -26,7 +26,7 @@ Negative scale values are supported for margins, scroll margins, `inset-*`, `ins
 ## Typography
 
 - Font family: `font-sans`, `font-serif`, `font-mono`, or a matching custom `--font-*` token.
-- Size: `text-xs`, `text-sm`, `text-base`, `text-lg`, `text-xl`, `text-2xl` through `text-9xl`, or a matching custom `--text-*` token.
+- Size: `text-xs`, `text-sm`, `text-base`, `text-lg`, `text-xl`, `text-2xl` through `text-12xl`, numeric `text-<n>` sizes using the shared spacing scale, or a matching custom `--text-*` token.
 - Weight: `font-thin`, `font-extralight`, `font-light`, `font-normal`, `font-medium`, `font-semibold`, `font-bold`, `font-extrabold`, `font-black`, and token-backed values.
 - Line height: `leading-none`, `leading-tight`, `leading-snug`, `leading-normal`, `leading-relaxed`, `leading-loose`, or matching token values.
 - Tracking: `tracking-tighter`, `tracking-tight`, `tracking-normal`, `tracking-wide`, `tracking-wider`, `tracking-widest`, or a matching token.

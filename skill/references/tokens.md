@@ -45,7 +45,7 @@ Those property names allow matching color utilities such as `bg-brand-600` and `
 - Default stack settings: `--default-font-family`, `--default-font-feature-settings`, `--default-font-variation-settings`, `--default-mono-font-family`, `--default-mono-font-feature-settings`, `--default-mono-font-variation-settings`.
 - Weight: `--font-weight-thin`, `--font-weight-extralight`, `--font-weight-light`, `--font-weight-normal`, `--font-weight-medium`, `--font-weight-semibold`, `--font-weight-bold`, `--font-weight-extrabold`, `--font-weight-black`.
 - Optical and size behavior: `--font-optical-sizing`, `--font-size-adjust`.
-- Text sizes: `--text-xs`, `--text-sm`, `--text-base`, `--text-lg`, `--text-xl`, `--text-2xl`, `--text-3xl`, `--text-4xl`, `--text-5xl`, `--text-6xl`, `--text-7xl`, `--text-8xl`, `--text-9xl`. Each size has a paired `--text-<size>--line-height` token (for example `--text-base--line-height`).
+- Text sizes: `--text-xs`, `--text-sm`, `--text-base`, `--text-lg`, `--text-xl`, `--text-2xl`, `--text-3xl`, `--text-4xl`, `--text-5xl`, `--text-6xl`, `--text-7xl`, `--text-8xl`, `--text-9xl`, `--text-10xl`, `--text-11xl`, `--text-12xl`. Each size has a paired `--text-<size>--line-height` token (for example `--text-base--line-height`). Numeric `text-<n>` sizes use the shared `--spacing` scale, so `text-200` produces `calc(var(--spacing) * 200)` (50rem by default).
 - Leading: `--leading-tight`, `--leading-snug`, `--leading-normal`, `--leading-relaxed`, `--leading-loose`.
 - Tracking: `--tracking-tighter`, `--tracking-tight`, `--tracking-normal`, `--tracking-wide`, `--tracking-wider`, `--tracking-widest`.
 

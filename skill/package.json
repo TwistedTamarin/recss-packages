@@ -1,29 +1,26 @@
 {
-  "name": "@recss/skill",
-  "version": "0.8.2",
-  "description": "Portable recss Agent Skill for Codex, Claude Code, and compatible clients",
-  "license": "SEE LICENSE IN LICENSE",
-  "files": [
-    "SKILL.md",
-    "references",
-    "README.md",
-    "LICENSE",
-    "bin/recss-skill.cjs"
-  ],
-  "bin": {
-    "recss-skill": "./bin/recss-skill.cjs"
-  },
-  "scripts": {
-    "prepack": "node scripts/sync-skill.cjs"
-  },
-  "engines": {
-    "node": ">=18"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/TwistedTamarin/recss-packages.git",
-    "directory": "packages/@recss/skill"
-  },
-  "author": "TwistedTamarin ltd",
-  "homepage": "https://recss.twistedtamarin.com"
+    "name":  "@recss/skill",
+    "version":  "0.8.4",
+    "description":  "Portable recss Agent Skill for Codex, Claude Code, and compatible clients",
+    "license":  "SEE LICENSE IN LICENSE",
+    "files":  [
+                  "SKILL.md",
+                  "references",
+                  "README.md",
+                  "LICENSE",
+                  "bin/recss-skill.cjs"
+              ],
+    "bin":  {
+                "recss-skill":  "./bin/recss-skill.cjs"
+            },
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/TwistedTamarin/recss-packages.git",
+                       "directory":  "packages/@recss/skill"
+                   },
+    "author":  "TwistedTamarin ltd",
+    "homepage":  "https://recss.twistedtamarin.com"
 }
