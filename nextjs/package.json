@@ -1,0 +1,33 @@
+{
+  "name": "@recss/nextjs",
+  "version": "0.8.1",
+  "description": "Next.js integration for the recss Rust CLI",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./index.cjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./index.cjs",
+      "default": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@recss/cli": "0.8.1"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0",
+    "postcss": ">=8.4.0"
+  },
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://twistedtamarin.com"
+}

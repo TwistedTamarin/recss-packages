@@ -1,0 +1,22 @@
+{
+  "name": "@recss/cli-linux-x64",
+  "version": "0.8.1",
+  "description": "recss CLI binary for Linux x64",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./bin/recss",
+  "bin": {
+    "recss": "./bin/recss"
+  },
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin/recss",
+    "LICENSE"
+  ],
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://twistedtamarin.com"
+}

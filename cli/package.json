@@ -1,0 +1,33 @@
+{
+  "name": "@recss/cli",
+  "version": "0.8.1",
+  "description": "Platform-aware recss command line runner",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "bin": {
+    "recss": "./bin/recss.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/recss.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "@recss/cli-darwin-universal": "0.8.1",
+    "@recss/cli-linux-x64": "0.8.1",
+    "@recss/cli-win32-x64": "0.8.1"
+  },
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://twistedtamarin.com"
+}

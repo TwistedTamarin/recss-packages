@@ -1,0 +1,24 @@
+{
+  "name": "@recss/skill",
+  "version": "0.8.1",
+  "description": "Portable recss Agent Skill for Codex, Claude Code, and compatible clients",
+  "license": "SEE LICENSE IN LICENSE",
+  "files": [
+    "SKILL.md",
+    "references",
+    "README.md",
+    "LICENSE",
+    "bin/recss-skill.cjs"
+  ],
+  "bin": {
+    "recss-skill": "./bin/recss-skill.cjs"
+  },
+  "scripts": {
+    "prepack": "node scripts/sync-skill.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://recss.twistedtamarin.com"
+}

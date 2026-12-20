@@ -1,0 +1,19 @@
+{
+  "name": "@recss/cli-darwin-universal",
+  "version": "0.8.1",
+  "description": "Universal recss CLI binary for macOS arm64 and x64",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./bin/recss",
+  "bin": {
+    "recss": "./bin/recss"
+  },
+  "os": [
+    "darwin"
+  ],
+  "files": [
+    "bin/recss",
+    "LICENSE"
+  ],
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://twistedtamarin.com"
+}

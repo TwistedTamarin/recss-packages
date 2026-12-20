@@ -1,0 +1,30 @@
+{
+  "name": "@recss/vite",
+  "version": "0.8.1",
+  "description": "Vite integration for the recss Rust CLI",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@recss/cli": "0.8.1"
+  },
+  "peerDependencies": {
+    "vite": "^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+  },
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://twistedtamarin.com"
+}

@@ -1,0 +1,55 @@
+{
+  "name": "@recss/native",
+  "version": "0.8.1",
+  "description": "React Native and Expo integration for recss",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./metro": {
+      "types": "./metro.d.ts",
+      "require": "./metro.js",
+      "import": "./metro.js"
+    },
+    "./postcss": {
+      "types": "./postcss.d.ts",
+      "import": "./postcss.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "metro.js",
+    "metro.d.ts",
+    "postcss.js",
+    "postcss.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@recss/cli": "0.8.1"
+  },
+  "peerDependencies": {
+    "@expo/metro-config": "^58.0.0",
+    "expo": "^58.1.0",
+    "postcss": ">=8.4.0",
+    "react-native": "^0.88.1",
+    "react-native-css": "4.0.0-rc.1"
+  },
+  "peerDependenciesMeta": {
+    "@expo/metro-config": {
+      "optional": true
+    },
+    "expo": {
+      "optional": true
+    }
+  },
+  "author": "TwistedTamarin Ltd",
+  "homepage": "https://twistedtamarin.com"
+}

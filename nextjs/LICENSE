@@ -1,0 +1,55 @@
+recss COMMUNITY LICENSE
+Version 1.1
+
+Copyright (c) 2026 TwistedTamarin Ltd.
+https://twistedtamarin.com
+
+This license applies to recss materials owned by TwistedTamarin Ltd. Third-party components remain subject to their respective licenses.
+
+1. Definitions
+
+"recss" means the software, source code, binaries, documentation, and other materials distributed by TwistedTamarin Ltd under this license.
+
+"Derivative Framework" means a modification or derivative of recss, or a work substantially based on recss, that is offered as a reusable CSS framework, utility-class generator, compiler, build plugin, or hosted service whose primary purpose is to provide functionality substantially similar to recss.
+
+"Integrated Product" means an application, website, service, or other product that uses recss as an implementation component and is not primarily offered as recss or a Derivative Framework.
+
+"Contribution" means code, documentation, or other material intentionally submitted to TwistedTamarin Ltd for inclusion in or documentation of recss.
+
+2. License grant
+
+Subject to this license, TwistedTamarin Ltd grants you a worldwide, royalty-free, non-exclusive license to use, reproduce, modify, and redistribute recss and Derivative Frameworks for personal, educational, research, and other non-commercial purposes. You may use recss, including its CLI, Vite plugin, and generated CSS, to develop, build, and distribute Integrated Products, including commercial Integrated Products, and may charge for those Integrated Products.
+
+When redistributing recss or a Derivative Framework, you must include this license and preserve applicable copyright and attribution notices. A Derivative Framework distributed under this grant must remain subject to this license.
+
+3. Commercial framework rights reserved
+
+You may not sell, license for a fee, or charge subscription, usage, or access fees for recss or a Derivative Framework as a standalone or primary product. You may not offer a hosted service whose primary purpose is to provide recss or a Derivative Framework. These commercial framework rights are reserved exclusively to TwistedTamarin Ltd unless it grants you separate written permission.
+
+This restriction does not prohibit charging for an Integrated Product, nor does it prohibit free redistribution permitted by Section 2.
+
+4. Contributions
+
+Contributors retain copyright ownership of their Contributions. Submitting a Contribution does not assign or transfer its copyright to TwistedTamarin Ltd.
+
+By submitting a Contribution for inclusion in recss, you grant TwistedTamarin Ltd a worldwide, perpetual, irrevocable, royalty-free, non-exclusive, transferable, and sublicensable license to use, reproduce, modify, create derivative works from, distribute, publicly display, publicly perform, make available, and otherwise exploit the Contribution, in whole or in part, in any medium and for any purpose. This includes the right to distribute Contributions as part of recss and to license Contributions, alone or with other works, under commercial, proprietary, or other terms.
+
+You retain the right to use, modify, and license your Contribution independently, subject to third-party rights and the restrictions that apply when using recss itself. No separate copyright assignment or signed contributor agreement is required.
+
+By submitting a Contribution, you confirm that you have the right to grant this license. Identify third-party or pre-existing material and its license when submitting it.
+
+5. Trademarks
+
+This license does not grant permission to use the TwistedTamarin or recss names, logos, or trademarks except to identify the unmodified software and its origin.
+
+6. Termination
+
+Your rights under this license terminate automatically if you materially breach it. Rights may be reinstated if TwistedTamarin Ltd expressly reinstates them in writing.
+
+7. Disclaimer and limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, recss IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, TWISTEDTAMARIN LTD AND CONTRIBUTORS WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH recss OR ITS USE.
+
+8. Governing law
+
+This license and any dispute arising from it are governed by the laws of England and Wales. The courts of England and Wales have exclusive jurisdiction, subject to any mandatory rights that cannot be excluded by law.
